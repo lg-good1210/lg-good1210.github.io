@@ -1,10 +1,11 @@
 ---
-title: Links
+# title: Links
+title: "友链"
 links:
-  - title: GitHub
-    description: GitHub is the world's largest software development platform.
-    website: https://github.com
-    image: https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png
+  - title: 洛谷
+    description: 强大的算法编程社区，不仅有丰富的可在线评测的题库，还有许多教程内容。
+    website: https://www.luogu.com.cn
+    image: https://fecdn.luogu.com.cn/columba/static.325908fec383795b.logo-single-color.svg
 menu:
     main: 
         weight: 4

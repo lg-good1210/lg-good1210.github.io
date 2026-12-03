@@ -10,7 +10,7 @@ favicon        = "img/favicon.png"
 SortBy              = "default"
 
 [footer]
-    since      = 2020
+    since      = 2026
     customText = ""
 
 [dateFormat]
@@ -19,12 +19,12 @@ SortBy              = "default"
 
 [sidebar]
     emoji    = "🍥"
-    subtitle = "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    subtitle = "HA 初一 OIer"
     avatar   = "img/avatar.png"
 
 [article]
     headingAnchor = false
-    math          = false
+    math          = true # 默认为 false
     readingTime   = true
 
     [article.license]
